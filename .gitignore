@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Credentials
+*.pem
+*.key
+.env
+
+# Terraform lock can be committedO
+
